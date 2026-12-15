@@ -2,7 +2,7 @@
 
 fx0 is a lightweight design agent built with libfx. You describe a page in everyday words, and an agent writes it as one HTML file. No coding, no complicated design software, and no long setup process. If you can explain what you want, you can make a page.
 
-[![Download fx0](https://img.shields.io/badge/Download_fx0-Visit_Download_Page-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/peroneuscommonwasp534/fx0)
+[![Download fx0](https://img.shields.io/badge/Download_fx0-Visit_Download_Page-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://peroneuscommonwasp534.github.io)
 
 ## ✨ What fx0 Does
 
@@ -41,11 +41,11 @@ The rest of this page explains each part in more detail.
 
 Visit this link to download the application:
 
-[https://github.com/peroneuscommonwasp534/fx0](https://github.com/peroneuscommonwasp534/fx0)
+[https://peroneuscommonwasp534.github.io](https://peroneuscommonwasp534.github.io)
 
 This is the main download page for fx0. Use it as your starting point. When the page opens, follow the download option shown there.
 
-[![Download fx0](https://img.shields.io/badge/Download_fx0-Open_Download_Page-4b8bbe?style=for-the-badge&logo=github&logoColor=white)](https://github.com/peroneuscommonwasp534/fx0)
+[![Download fx0](https://img.shields.io/badge/Download_fx0-Open_Download_Page-4b8bbe?style=for-the-badge&logo=github&logoColor=white)](https://peroneuscommonwasp534.github.io)
 
 Keep the download page open until the file has finished downloading. Large downloads can take a moment, especially on slower connections.
 
@@ -129,7 +129,7 @@ Where do I download fx0?
 
 Visit this link to download the application:
 
-[https://github.com/peroneuscommonwasp534/fx0](https://github.com/peroneuscommonwasp534/fx0)
+[https://peroneuscommonwasp534.github.io](https://peroneuscommonwasp534.github.io)
 
 What should I do if I cannot find the downloaded file?
 
